@@ -3,7 +3,7 @@
 Statische Homepage (reines HTML/CSS, kein JavaScript).
 
 ## Struktur
-- `index.html` – die Seite (lief über GitHub Pages und Vercel ohne Anpassung)
+- `index.html` – die Seite (läuft über GitHub Pages und Vercel ohne Anpassung)
 - `css/style.css` – Gestaltung und Animationen (Schriften eingebettet, keine externen Abhängigkeiten)
 - `assets/` – Horde-Banner als Fraktionsmotiv, in feste Querstange und beweglichen Stoff geteilt
 - `screenshots/` – echte Browser-Screenshots (Desktop 1440 px, Mobil 390 px)

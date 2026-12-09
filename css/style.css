@@ -474,8 +474,8 @@ strong { color: var(--gold-2); font-weight: 600; }
 .clouds { will-change: transform; }
 .clouds-a { animation: drift-a 175s linear infinite; animation-delay: -70s; }
 .clouds-b { animation: drift-b 120s linear infinite; animation-delay: -46s; }
-@keyframes drift-a { from { transform: translateX(0); } to { transform: translateX(-2300px); } }
-@keyframes drift-b { from { transform: translateX(0); } to { transform: translateX(-2200px); } }
+@keyframes drift-a { from { transform: translateX(0); } to { transform: translateX(-2400px); } }
+@keyframes drift-b { from { transform: translateX(0); } to { transform: translateX(-2300px); } }
 
 /* Banner: Stange fest, Stoff bewegt den freien Saum am stärksten */
 .banner-bar, .banner-cloth {
@@ -496,8 +496,8 @@ strong { color: var(--gold-2); font-weight: 600; }
 
 /* Flammen aus dem Ursprung zwischen den Holzscheiten */
 .flame { transform-box: fill-box; transform-origin: 50% 100%; will-change: transform, opacity; }
-.flame-outer { animation: flame-outer 3.7s ease-in-out infinite; }
-.flame-mid   { animation: flame-mid 2.6s ease-in-out infinite; }
+.flame-main  { animation: flame-outer 3.7s ease-in-out infinite; }
+.flame-echo  { animation: flame-mid 2.6s ease-in-out infinite; }
 .flame-inner { animation: flame-inner 2.05s ease-in-out infinite; }
 
 @keyframes flame-outer {
